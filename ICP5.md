@@ -4,19 +4,19 @@
 
 * Traffic
 * Highway
-* INtersection
+* Intersection
 
 ![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP5/Documentation/ClassificationCNN.png)
 
 
 # Dataset to classification model :
 
-## Test and train data hierarchy is shown , which is fed to the model
+## Test and train data hierarchy is shown, which is fed to the model
 
 ![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP5/Documentation/data_hierarchy.png)
 
 # Retrain Inception Model final layer for traffic Dataset accuracy
-## Validation Accuray =33 %
+## Validation Accuray = 33 %
 
 ![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP5/Documentation/Retrain_validation.png)
 
