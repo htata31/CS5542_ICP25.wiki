@@ -15,7 +15,7 @@
 
 ![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP5/Documentation/data_hierarchy.png)
 
-#Retrain Inception Model final layer for traffic Dataset accuracy
+# Retrain Inception Model final layer for traffic Dataset accuracy
 
 ## Train Accuracy = 42 %
 
