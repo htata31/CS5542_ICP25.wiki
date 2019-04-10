@@ -1,0 +1,18 @@
+# Objectives:
+1. Change the network structure
+1. Try experimenting with different hyper-parameters
+1. Plot the reconstruction loss using Matplotlib
+1. Visualize the 2d latent space using Matplotlib
+
+## Change the network structure
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/NetworkArchitecture1.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/NetworkArchitecture2.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/NetworkArchitecture3.png)
+
+## Try experimenting with different hyper-parameters
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/HyperParameter3.png)
+
+## Plot the reconstruction loss using Matplotlib
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/HyperParameter1.png)
