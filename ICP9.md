@@ -16,3 +16,15 @@
 
 ## Plot the reconstruction loss using Matplotlib
 ![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/HyperParameter1.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/HyperParameter2.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/cost1.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/Reconstruction_visualize.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/visualize_2d_2.png)
+
+## Visualize the 2d latent space using Matplotlib
+![](https://github.com/htata31/CS5542_ICP25/blob/master/ICP9/docs/Visualize_2d.png)
+
