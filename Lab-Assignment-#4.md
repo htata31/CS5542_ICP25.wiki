@@ -30,9 +30,22 @@ Process For Clustering
 
 Steps for clustering on Traffic Dataset
 1. Parsing the image dataset and reading it.
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/cluster1.png)
+
 1. It’s a 3-dimensional image of shape (X, Y, Z). For clustering the image using k-means, we first need to convert it into a 2-dimensional array whose shape will be (length*width, channels). In our example, this will be (X*Y, Z).
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Cluster2.png)
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Cluster_size.png)
+
 1. We can see that the image has been converted to a 2-dimensional array. Next, fit the k-means algorithm on this reshaped array and obtain the clusters. The cluster_centers_ function of k-means will return the cluster centers and labels_ function will give us the label for each pixel (it will tell us which pixel of the image belongs to which cluster).
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/cluster3.png)
+
 1. I have chosen 8 clusters because it was fetching me the good results. Now, let’s bring back the clusters to their original shape, i.e. 3-dimensional image.
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/cluster3.png)
 
 * **It can segment the objects in the image and give impressive results.**
 
@@ -108,23 +121,38 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 ![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/generate_captions.png)
 
 ### Output
-
-
 ### Captions
 **Before Segmentation**
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/show_and_tell/testimages/191.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/show_and_tell/testimages/192.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/show_and_tell/testimages/193.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/show_and_tell/testimages/194.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/show_and_tell/testimages/195.jpg)
 
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Generate_Before.png)
 
 
 **After Segmentation**
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/convimages/191.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/convimages/192.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/convimages/193.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/convimages/194.jpg)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/convimages/195.jpg)
+
+
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Generate_After.png)
+
+
 
 ### Measure the accuracy of the generated captions in BLEU
 **Before Segmentation**
 
-
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Eval2.png)
 
 **After Segmentation**
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Eval.png)
 
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/BLEU_SCORE.png)
+
 
 REFERENCES
 1. https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/
