@@ -120,27 +120,18 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 ![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1009.jpg)
 
 ### Captions
+**Before Segmentation**
+
 ![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/Generated_Captions.png)
 
+**After Segmentation**
+
 ### Measure the accuracy of the generated captions in BLEU
+**Before Segmentation**
+
 ![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/BLEU_SCORE.png)
 
-## Data Analytics based on Unsupervised Learning
-* Text classification is done with the help of K-Means Clustering.
-* Give the captions data as input to the k-means.
-* The number of clusters = 5 is given to the code.
-* The code will form 5 clusters on the caption data
-
-* Test a caption to which cluster it belongs
-### Code
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/unsupervised_learning_code.png)
-
-### Output
-### Clusters
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/cluster1.png)
-
-### Prediction
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/prediction_clustering.png)
+**After Segmentation**
 
 REFERENCES
 1. https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/
