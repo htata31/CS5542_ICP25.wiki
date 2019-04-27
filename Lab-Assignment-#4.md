@@ -147,10 +147,10 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 ### Measure the accuracy of the generated captions in BLEU
 **Before Segmentation**
 
-![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Eval2.png)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Eval.png)
 
 **After Segmentation**
-![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Eval.png)
+![](https://github.com/htata31/CS5542_ICP25/blob/master/LAB4/Docs/Eval2.png)
 
 
 
