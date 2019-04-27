@@ -108,30 +108,23 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 ![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/generate_captions.png)
 
 ### Output
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1000.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1001.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1002.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1003.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1004.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1005.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1006.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1007.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1008.jpg)
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/show_and_tell/testimages/1009.jpg)
+
 
 ### Captions
 **Before Segmentation**
 
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/Generated_Captions.png)
+
 
 **After Segmentation**
 
 ### Measure the accuracy of the generated captions in BLEU
 **Before Segmentation**
 
-![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/BLEU_SCORE.png)
+
 
 **After Segmentation**
+
+![](https://github.com/htata31/CS5542_LAB25_3/blob/master/SourceCode/Docs/BLEU_SCORE.png)
 
 REFERENCES
 1. https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/
